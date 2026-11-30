@@ -65,11 +65,11 @@ Experienced in AWS, Azure, Kubernetes, Terraform, Ansible, Linux and CI/CD, with
 **Electronics Engineering — Ingeniero Civil Electrónico** · January 2017  
 6-year professional engineering degree
 
-- Graduated with maximum distinction (6.6/7.0).
+- Graduated with maximum distinction.
 
 ## Skills
 
-**Cloud & infrastructure:** AWS, Azure, Kubernetes, Amazon EKS, Docker, Linux
+**Cloud & infrastructure:** AWS, Azure, Kubernetes, Helm, Amazon EKS, Docker, Linux
 
 **Infrastructure as Code:** Terraform, Ansible
 
@@ -77,7 +77,10 @@ Experienced in AWS, Azure, Kubernetes, Terraform, Ansible, Linux and CI/CD, with
 
 **Programming & automation:** Python, Bash, TypeScript
 
-**Monitoring & observability:** Grafana, Prometheus, AWS CloudWatch, SNS
+**Monitoring & observability:** Grafana, Prometheus, AWS CloudWatch, SNS, Sentry
 
-**Databases & caching:** PostgreSQL, MySQL, MongoDB, Redis
+**Databases & caching:** PostgreSQL, MySQL, MongoDB, Redis, Snowflake
 
+**Software development:** Typescript, Javascript, Express.js, Node.js, Django, Vitest, Jest, Pytest 
+
+**Other keywords**: TCP/IP, MQTT, HTTP, REST APIs, LLM, SQL, Incident Management, OpenAPI

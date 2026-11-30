@@ -50,7 +50,7 @@ jobs:
 
       - name: Convert to HTML and PDF
         run: |
-          for variant in infra backend iot; do
+          for variant in infra backend iot infra-esp backend-esp iot-esp; do
             for format in html pdf; do
               args=()
 
