@@ -2,7 +2,7 @@
 # Matias Guzman
 
 **Senior Backend Engineer**  
-[matiasguzman@posteo.com](mailto\:matiasguzman@posteo.com) · Based in Chile · Open to relocation to Ireland
+[matiasguzman@posteo.com](mailto\:matiasguzman@posteo.com) 
 
 **LinkedIn:** [linkedin.com/in/matiasguzlop](https://linkedin.com/in/matiasguzlop)  
 **GitHub:** [github.com/matiasguzlop](https://github.com/matiasguzlop)  

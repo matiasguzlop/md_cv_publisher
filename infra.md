@@ -1,7 +1,7 @@
 # Matias Guzman
 
 **DevOps / SRE / Infrastructure Engineer**  
-matiasguzman@posteo.com · Based in Chile · Open to relocation to Ireland and Spain
+[matiasguzman@posteo.com](mailto\:matiasguzman@posteo.com) 
 
 **LinkedIn:** [linkedin.com/in/matiasguzlop](https://linkedin.com/in/matiasguzlop)  
 **GitHub:** [github.com/matiasguzlop](https://github.com/matiasguzlop)  
