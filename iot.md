@@ -1,7 +1,7 @@
 # Matias Guzman
 
 **Software & IoT Engineer | Electronics Engineer**  
-matiasguzman@posteo.com · Based in Chile · Open to relocation to Ireland
+matiasguzman@posteo.com  
 
 **LinkedIn:** [linkedin.com/in/matiasguzlop](https://linkedin.com/in/matiasguzlop)  
 **GitHub:** [github.com/matiasguzlop](https://github.com/matiasguzlop)  
