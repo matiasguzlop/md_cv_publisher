@@ -1,6 +1,6 @@
 # Matias Guzman
 
-**DevOps / SRE / Infrastructure Engineer**  
+**DevOps & Infrastructure Engineer**  
 [matiasguzman@posteo.com](mailto\:matiasguzman@posteo.com) 
 
 **LinkedIn:** [linkedin.com/in/matiasguzlop](https://linkedin.com/in/matiasguzlop)  
@@ -9,9 +9,9 @@
 
 ## Professional Summary
 
-Software Engineer with 9+ years of experience, focused on cloud infrastructure, DevOps, infrastructure automation and system reliability.
-
-Experienced in AWS, Azure, Kubernetes, Terraform, Ansible, Linux and CI/CD, with a strong software engineering background. Led infrastructure migrations, improved distributed system architectures and managed production environments, focusing on operational reliability and maintainability.
+DevOps & Infrastructure Engineer with 9+ years of experience in software engineering, cloud infrastructure and production systems.
+Strong hands-on experience with AWS, Kubernetes, Terraform, Ansible, Linux and CI/CD automation. Proven experience leading cloud migrations, operating production environments, automating infrastructure and improving distributed system reliability.
+Strong software engineering background, combining infrastructure expertise with Python, Bash and TypeScript development.
 
 ## Work Experience
 
@@ -19,31 +19,34 @@ Experienced in AWS, Azure, Kubernetes, Terraform, Ansible, Linux and CI/CD, with
 
 **Software Engineer** · May 2026–Present
 
-- Developing automation tools for the Corporate Quality team, supporting secure and compliant use of open-source software.
+- Develop automation tools supporting secure and compliant use of open-source software across the organization.
+- Develop and maintain internal engineering tools and automated workflows.
+- Collaborate with a US-based engineering team within an enterprise software environment.
 
 ### Chilean Ministry of Economy
 
-**Technical Lead / Software Engineer** · November 2023–April 2026
+**Technical Lead / Platform Engineer** · November 2023–April 2026
 
-- Led the migration of legacy infrastructure to AWS EKS using Kubernetes, Terraform and GitLab CI, improving system scalability, deployment reliability and speed.
-- Standardised Git branching practices in the team to streamline deployments and release management.
-- Led the redesign of a microservices architecture using AWS SQS and Lambda, improving fault tolerance and service independence.
-- Worked with AWS RDS, CloudWatch, SNS and WAF to support database operations, monitoring, alerting and infrastructure security.
-- Owned the Unified Permits System (SUPER), guiding technical decisions around reliability, scalability and maintainability.
-- Mentored developers through code reviews and promoted maintainable engineering practices.
+- Led the migration of legacy infrastructure to AWS EKS, using Terraform, Ansible and Kubernetes to automate infrastructure provisioning and application deployments.
+- Implemented and maintained CI/CD pipelines using GitLab CI and Jenkins, improving deployment consistency and reliability.
+- Managed production cloud infrastructure, including Kubernetes workloads, AWS RDS, Redis and AWS WAF.
+- Implemented monitoring and alerting solutions using AWS CloudWatch and SNS to support production operations.
+- Redesigned distributed services using AWS SQS and Lambda, improving fault tolerance and reducing service coupling.
+- Owned the technical architecture and operational reliability of the Unified Permits System (SUPER).
+- Led technical decision-making, code reviews and developer mentoring.
 
 ### ENGUZ SpA
 
-**Co-Founder / Software Engineer** · September 2017–December 2025 (part-time)
+**Co-Founder / Infrastructure & Software Engineer** · September 2017–December 2025 (part-time)
 
 - Co-founded a software consultancy delivering custom solutions for industrial and commercial clients.
 - Designed, deployed and operated production systems using AWS, Azure, Linux and Docker.
-- Managed cloud infrastructure, containerised deployments and CI/CD automation.
+- Managed cloud infrastructure, containerized deployments and CI/CD automation.
 - Owned software architecture, database management, deployments and ongoing system maintenance.
 
 ### Enerlink S.A.
 
-**Backend Engineer** · April 2023–October 2023
+**Backend & DevOps Engineer** · April 2023–October 2023
 
 - Managed AWS infrastructure and CI/CD pipelines supporting software systems in the energy sector.
 - Refactored legacy services to improve maintainability and operational stability.
